@@ -1,2 +1,3 @@
-# wreckage
-Wreckage: Six Crowns, a web game (built files)
+# Wreckage: Six Crowns
+
+The built game. Play it at https://bobvindt.nl/wreckage/
